@@ -44,8 +44,8 @@ export const hero = {
 export const heroStats = [
   { icon: "tower" as const, value: YEARS, suffix: "+", label: "წლიანი გამოცდილება" },
   { icon: "team" as const, value: 1481, suffix: "", label: "დასრულებული პროექტი" },
-  { icon: "shield" as const, value: 97, suffix: "", label: "კვალიფიციური თანამშრომელი" },
-  { icon: "hardhat" as const, value: 15000, suffix: "", label: "კმაყოფილი მომხმარებელი" },
+  { icon: "shield" as const, value: 30, suffix: "", label: "კვალიფიციური თანამშრომელი" },
+  { icon: "hardhat" as const, value: 4000, suffix: "+", label: "კმაყოფილი მომხმარებელი" },
 ];
 
 export const homeServices = [
@@ -85,8 +85,8 @@ export const homeServices = [
 export const stats = [
   { v: YEARS, suffix: "", k: "წლიანი გამოცდილება საინჟინრო საქმიანობაში" },
   { v: 1481, suffix: "", k: "დიდი და მცირე პროექტი" },
-  { v: 97, suffix: "", k: "კვალიფიციური თანამშრომელი" },
-  { v: 15000, suffix: "", k: "კმაყოფილი მომხმარებელი" },
+  { v: 30, suffix: "", k: "კვალიფიციური თანამშრომელი" },
+  { v: 4000, suffix: "+", k: "კმაყოფილი მომხმარებელი" },
 ];
 
 export const partners = [
