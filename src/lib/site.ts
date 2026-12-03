@@ -514,7 +514,7 @@ export const galleryGroups = [
     ],
   },
   {
-    label: "თეჯირი",
+    label: "რენტგენოდაცვა",
     images: [
       "/img/gallery/IMG_5658.jpg",
       "/img/gallery/IMG_6200.jpg",

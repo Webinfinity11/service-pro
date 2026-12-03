@@ -75,7 +75,7 @@ export const galleryGroupLabelsEn: string[] = [
   "Sandwich panels",
   "Thermal insulation",
   "Concrete drilling",
-  "Screens",
+  "X-ray shielding",
   "Construction",
 ];
 
