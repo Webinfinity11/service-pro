@@ -71,7 +71,6 @@ export const galleryGroupLabelsEn: string[] = [
   "Clinics",
   "Deck flooring",
   "Machinery",
-  "Inicio",
   "Interiors",
   "Sandwich panels",
   "Thermal insulation",

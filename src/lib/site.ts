@@ -328,6 +328,12 @@ export const galleryGroups = [
       "/img/gallery/IMG_3984.jpg",
       "/img/gallery/IMG_5229-min.jpg",
       "/img/gallery/22122011245-min.jpg",
+      "/img/gallery/IMG_5245.jpg",
+      "/img/gallery/IMG_5248.jpg",
+      "/img/gallery/IMG_5251.jpg",
+      "/img/gallery/IMG_5253.jpg",
+      "/img/gallery/IMG_5255.jpg",
+      "/img/gallery/IMG_5260.jpg",
     ],
   },
   {
@@ -387,17 +393,6 @@ export const galleryGroups = [
       "/img/gallery/viber_image_2022-02-16_12-52-09-458.jpg",
       "/img/gallery/viber_image_2022-02-16_12-52-09-728.jpg",
       "/img/gallery/viber_image_2022-02-16_12-52-09-822.jpg",
-    ],
-  },
-  {
-    label: "ინიციო",
-    images: [
-      "/img/gallery/IMG_5245.jpg",
-      "/img/gallery/IMG_5248.jpg",
-      "/img/gallery/IMG_5251.jpg",
-      "/img/gallery/IMG_5253.jpg",
-      "/img/gallery/IMG_5255.jpg",
-      "/img/gallery/IMG_5260.jpg",
     ],
   },
   {
