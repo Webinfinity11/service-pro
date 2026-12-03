@@ -70,13 +70,12 @@ export const statLabelsEn: string[] = [
 export const galleryGroupLabelsEn: string[] = [
   "Clinics",
   "Deck flooring",
-  "Machinery",
+  "Mechanics",
   "Interiors",
   "Sandwich panels",
   "Thermal insulation",
   "Concrete drilling",
   "Screens",
-  "Mechanics",
   "Construction",
 ];
 
