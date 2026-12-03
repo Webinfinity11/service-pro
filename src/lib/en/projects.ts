@@ -238,6 +238,57 @@ export const highlightProjectsEn: Project[] = [
       "Dismantling, reconstruction and replacement of shut-off / control and monitoring devices on the steam generation system, distribution network and condensate drainage system",
       "Adjustment, commissioning and balancing of steam-consuming equipment"
     ]
+  },
+  {
+    "form": "",
+    "name": "Wimm-Bill-Dann Georgia — dairy products plant",
+    "scope": [
+      "Thermal insulation of the production steam, hot water, condensate and chilled water pipelines"
+    ]
+  },
+  {
+    "form": "",
+    "name": "Jo Ann University Hospital",
+    "scope": [
+      "Supply and installation of the heating, ventilation and air conditioning system for the catheterisation laboratories",
+      "Manufacture and installation of composite air ducts",
+      "Supply, installation and servicing of hygienic air handling units (HAHU)"
+    ]
+  },
+  {
+    "form": "",
+    "name": "Medalpha — medical centre, Chokhatauri",
+    "scope": [
+      "Supply and installation of hygienic vinyl flooring in the operating block"
+    ]
+  },
+  {
+    "form": "",
+    "name": "Medalpha — medical centre, Lanchkhuti",
+    "scope": [
+      "Supply and installation of hygienic vinyl flooring in the operating block"
+    ]
+  },
+  {
+    "form": "",
+    "name": "Medalpha — medical centre, Ozurgeti",
+    "scope": [
+      "Supply and installation of hygienic vinyl flooring in the operating block"
+    ]
+  },
+  {
+    "form": "",
+    "name": "Medalpha — medical centre, Kaspi",
+    "scope": [
+      "Supply and installation of hygienic vinyl flooring in the operating block"
+    ]
+  },
+  {
+    "form": "",
+    "name": "Inicio — multi-profile clinic, Tbilisi",
+    "scope": [
+      "Renovation works"
+    ]
   }
 ];
 
