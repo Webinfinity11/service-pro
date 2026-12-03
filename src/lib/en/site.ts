@@ -77,6 +77,7 @@ export const galleryGroupLabelsEn: string[] = [
   "Thermal insulation",
   "Concrete drilling",
   "Screens",
+  "Construction",
 ];
 
 export const aboutParagraphsEn: string[] = [
