@@ -41,7 +41,7 @@ export default function Lightbox({
       className="fixed inset-0 z-[60] flex flex-col bg-ink/97 backdrop-blur-sm"
       role="dialog"
       aria-modal="true"
-      aria-label={t.common.enlargePhoto}
+      aria-label={shot.video ? t.products.video : t.common.enlargePhoto}
     >
       <div className="flex items-center justify-between gap-4 border-b border-white/10 px-5 py-4 lg:px-8">
         <p className="tag text-white/60">
@@ -59,13 +59,29 @@ export default function Lightbox({
       </div>
 
       <div className={`relative flex-1 ${contain ? "bg-white" : ""}`} onClick={onClose}>
-        <Image
-          src={shot.src}
-          alt={shot.caption ?? ""}
-          fill
-          sizes="100vw"
-          className="object-contain p-4 lg:p-10"
-        />
+        {shot.video ? (
+          <div className="absolute inset-0 flex items-center justify-center p-4 lg:p-10">
+            <video
+              key={shot.video}
+              src={shot.video}
+              poster={shot.src}
+              controls
+              autoPlay
+              muted
+              playsInline
+              onClick={(e) => e.stopPropagation()}
+              className="max-h-full max-w-full"
+            />
+          </div>
+        ) : (
+          <Image
+            src={shot.src}
+            alt={shot.caption ?? ""}
+            fill
+            sizes="100vw"
+            className="object-contain p-4 lg:p-10"
+          />
+        )}
       </div>
 
       {images.length > 1 && (

@@ -5,7 +5,8 @@
  * lookup helpers.
  */
 
-export type Shot = { src: string; caption?: string };
+/** With `video` set, `src` is the poster frame. */
+export type Shot = { src: string; caption?: string; video?: string };
 
 export type IntroBlock = { h?: string; p?: string; list?: string[] };
 

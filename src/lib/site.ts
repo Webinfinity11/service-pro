@@ -306,7 +306,8 @@ export const gallery = [
   "/img/gallery/build-sante-office.jpg"
 ];
 
-/** Gallery tabs, in the old site's order; every photo in `gallery` sits in exactly one. */
+/** Gallery tabs, in the old site's order; every photo in `gallery` sits in exactly one.
+ *  An .mp4 entry is a video; its poster is the .jpg of the same name beside it. */
 export const galleryGroups = [
   {
     label: "კლინიკები",
@@ -356,6 +357,9 @@ export const galleryGroups = [
   {
     label: "მექანიკა",
     images: [
+      "/video/gallery/20261215_141035.mp4",
+      "/video/gallery/20261215_155503.mp4",
+      "/video/gallery/20261215_160132.mp4",
       "/img/gallery/20170811_163843.jpg",
       "/img/gallery/20180413_103412.jpg",
       "/img/gallery/02112011077.jpg",
@@ -526,6 +530,12 @@ export const galleryGroups = [
   {
     label: "მშენებლობა",
     images: [
+      "/video/gallery/20261215_141228.mp4",
+      "/video/gallery/20261215_141758.mp4",
+      "/video/gallery/20261215_141941.mp4",
+      "/video/gallery/20261215_143656.mp4",
+      "/video/gallery/20261215_152353.mp4",
+      "/video/gallery/20261215_153953.mp4",
       "/img/gallery/build-20250115_131721.jpg",
       "/img/gallery/build-20250115_131734.jpg",
       "/img/gallery/build-20250710_130009.jpg",

@@ -8,6 +8,9 @@ import type { Shot } from "@/lib/catalog";
 
 const STEP = 36;
 
+const toShot = (src: string): Shot =>
+  src.endsWith(".mp4") ? { src: src.replace(/\.mp4$/, ".jpg"), video: src } : { src };
+
 export default function GalleryGrid({
   images: input,
   fit = "cover",
@@ -20,7 +23,7 @@ export default function GalleryGrid({
   fit?: "cover" | "contain";
 }) {
   const { t } = useI18n();
-  const images: Shot[] = input.map((i) => (typeof i === "string" ? { src: i } : i));
+  const images: Shot[] = input.map((i) => (typeof i === "string" ? toShot(i) : i));
   const captioned = images.some((i) => i.caption);
   const contain = fit === "contain";
   const [shown, setShown] = useState(Math.min(STEP, images.length));
@@ -38,7 +41,7 @@ export default function GalleryGrid({
   return (
     <>
       <ul className={`grid grid-cols-2 gap-2 sm:grid-cols-3 lg:gap-3 ${compact ? "" : "lg:grid-cols-4"}`}>
-        {images.slice(0, shown).map(({ src, caption }, i) => (
+        {images.slice(0, shown).map(({ src, caption, video }, i) => (
           <li key={src}>
             <button
               type="button"
@@ -46,7 +49,7 @@ export default function GalleryGrid({
               className={`group relative flex h-full w-full flex-col overflow-hidden text-left ${
                 captioned ? "border border-line bg-white" : "bg-ink"
               }`}
-              aria-label={`${caption ?? t.common.photoN(i + 1)} — ${t.common.enlarge}`}
+              aria-label={`${caption ?? (video ? `${t.products.video} ${i + 1}` : t.common.photoN(i + 1))} — ${t.common.enlarge}`}
             >
               <span
                 className={`relative block aspect-4/3 overflow-hidden ${contain ? "bg-white" : "bg-ink"}`}
@@ -61,6 +64,16 @@ export default function GalleryGrid({
                     contain ? "object-contain p-4" : "object-cover group-hover:opacity-75"
                   }`}
                 />
+                {video && (
+                  <span
+                    aria-hidden
+                    className="absolute left-1/2 top-1/2 flex h-14 w-14 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-full bg-ink/70 text-white transition-colors group-hover:bg-red-ink"
+                  >
+                    <svg viewBox="0 0 24 24" className="ml-1 h-6 w-6" fill="currentColor">
+                      <path d="M7 4v16l13-8z" />
+                    </svg>
+                  </span>
+                )}
               </span>
               {caption && (
                 <span className="flex flex-1 items-start gap-3 border-t border-line p-4 text-sm font-semibold leading-snug text-ink transition-colors group-hover:text-red-ink">
