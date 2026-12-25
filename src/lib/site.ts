@@ -355,8 +355,15 @@ export const galleryGroups = [
     ],
   },
   {
-    label: "მექანიკა",
+    label: "მექანიკა - სანტექნიკა - ელექტროობა",
     images: [
+      "/video/gallery/emp-deaerator.mp4",
+      "/video/gallery/emp-chimney-3.mp4",
+      "/video/gallery/emp-video-03.mp4",
+      "/video/gallery/emp-video-04.mp4",
+      "/video/gallery/emp-chimney-assembly.mp4",
+      "/video/gallery/emp-installation-works.mp4",
+      "/video/gallery/emp-cyclotron.mp4",
       "/video/gallery/20261215_141035.mp4",
       "/video/gallery/20261215_155503.mp4",
       "/video/gallery/20261215_160132.mp4",
@@ -520,6 +527,7 @@ export const galleryGroups = [
   {
     label: "რენტგენოდაცვა",
     images: [
+      "/video/gallery/xray-shielding.mp4",
       "/img/gallery/IMG_5658.jpg",
       "/img/gallery/IMG_6200.jpg",
       "/img/gallery/IMG_7609.jpg",
@@ -536,6 +544,9 @@ export const galleryGroups = [
       "/video/gallery/20261215_143656.mp4",
       "/video/gallery/20261215_152353.mp4",
       "/video/gallery/20261215_153953.mp4",
+      "/video/gallery/build-20241223_144228.mp4",
+      "/video/gallery/build-cyclotron-1.mp4",
+      "/video/gallery/build-cyclotron-2.mp4",
       "/img/gallery/build-20250115_131721.jpg",
       "/img/gallery/build-20250115_131734.jpg",
       "/img/gallery/build-20250710_130009.jpg",

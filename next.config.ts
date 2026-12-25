@@ -1,6 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // The embedded browser panel proxies the dev server through 127.0.0.1.
+  allowedDevOrigins: ["127.0.0.1"],
   async redirects() {
     return [
       // Air filters moved out of the HVAC category into a section of their own.
